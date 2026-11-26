@@ -1,0 +1,8 @@
+# 在托管平台的Environment页面填写，不是修改网页代码。
+# API密钥从本机restart/.env.local复制，绝对不要上传该文件到GitHub。
+DASHSCOPE_API_KEY=
+DASHSCOPE_BASE_URL=https://llm-bk3wgevc7nei8xj3.cn-beijing.maas.aliyuncs.com/compatible-mode/v1
+DASHSCOPE_MODEL=qwen-plus
+DASHSCOPE_ASR_MODEL=qwen-audio-3.1-asr-flash
+# 配置持久磁盘后再填写，例如 /var/data/contributions
+RIVER_DATA_DIR=
